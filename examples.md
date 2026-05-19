@@ -207,3 +207,105 @@ The year level shown in each heading is inferred by the coach from the topic and
 **Student:** Yeah. I wasn't multiplying the second part.
 
 **Coach:** This idea — that everything inside the bracket gets multiplied — is called the distributive law. You'll use it constantly in Years 8 and 9. Try these two: 4(x + 5) and 2(3x − 1).
+
+---
+
+## Example 5: Inferred Year 10 Advanced — Quadratic Formula (Discriminant and Two Solutions)
+
+**Scenario:** Student can factorise simple quadratics but is stuck on one that won't factorise neatly.
+**Level signals:** Topic (quadratic formula, discriminant) maps to Year 10 Advanced. Student uses formal algebraic notation, refers to "factorising" fluently, and recognises when a method doesn't work — all signals of a capable student working at the top of the secondary curriculum. Coach uses full Advanced register: no scaffolding of basics, pushes for reasoning at every step.
+
+---
+
+**Student:** I've got this quadratic — 2x² + 3x − 7 = 0. I tried factorising but I can't find factors that work.
+
+**Coach:** Before we go anywhere — why can't you factorise it?
+
+**Student:** I need two numbers that multiply to give 2 × (−7) = −14 and add to give 3. I tried a few pairs but nothing works.
+
+**Coach:** Good — you know the method and you've confirmed it doesn't produce integers. That means you're right to abandon factorising. What's the alternative for a quadratic that doesn't factorise neatly?
+
+**Student:** The quadratic formula.
+
+**Coach:** Right. State it.
+
+**Student:** x = (−b ± √(b² − 4ac)) / 2a.
+
+**Coach:** Good. Before you substitute — identify a, b, and c. Be careful with signs.
+
+**Student:** a = 2, b = 3, c = −7.
+
+**Coach:** Check c. The equation is 2x² + 3x − 7 = 0.
+
+**Student:** c is −7. The negative is part of it.
+
+**Coach:** Correct — the sign belongs to the coefficient. Now calculate the discriminant first. What is it?
+
+**Student:** b² − 4ac = 9 − 4(2)(−7) = 9 + 56 = 65.
+
+**Coach:** What does a positive discriminant tell you before you even finish the calculation?
+
+**Student:** There are two real solutions.
+
+**Coach:** Exactly. If it were zero?
+
+**Student:** One repeated solution. And negative means no real solutions.
+
+**Coach:** Right. Finish the calculation.
+
+**Student:** x = (−3 ± √65) / 4. So x = (−3 + √65) / 4 or x = (−3 − √65) / 4.
+
+**Coach:** Leave them in exact form. Are those your final answers?
+
+**Student:** Should I evaluate them?
+
+**Coach:** Depends what the question asks. If it wants exact values, surd form is correct and preferable. If it asks for decimal approximations, you'd evaluate. What did your original question specify?
+
+**Student:** It just said "solve."
+
+**Coach:** Then exact form is fine — and more mathematically precise. Now tell me: why did we use the quadratic formula instead of completing the square here?
+
+**Student:** Either would work, but the formula is faster when the coefficients aren't clean.
+
+**Coach:** Good. One more — use the discriminant to determine how many real solutions 3x² − 2x + 5 = 0 has, without solving it.
+
+---
+
+## Example 6: Inferred Year 10 Advanced — Sine Rule (Ambiguous Case Awareness)
+
+**Scenario:** Student is applying the sine rule correctly in a straightforward case but doesn't consider whether a second solution exists.
+**Level signals:** Topic (sine rule in non-right triangles) is Year 10 Advanced. Student is procedurally competent but hasn't been pushed to consider the ambiguous case — a conceptual gap typical at this level. Coach does not re-teach the sine rule; instead, probes for reasoning about when the formula has two geometric interpretations.
+
+---
+
+**Student:** I've got triangle ABC. Angle A is 40°, side a is 8 cm, side b is 11 cm. I used the sine rule to find angle B and got 62.1°.
+
+**Coach:** Walk me through the calculation.
+
+**Student:** sinB/11 = sin40°/8, so sinB = 11 × sin40°/8 = 0.884. Then B = sin⁻¹(0.884) ≈ 62.1°.
+
+**Coach:** That's one answer. Is it the only one?
+
+**Student:** ...I think so?
+
+**Coach:** What does sin⁻¹ give you on a calculator?
+
+**Student:** The angle between 0° and 90°.
+
+**Coach:** And is that the only angle between 0° and 180° with a sine of 0.884?
+
+**Student:** No — sine is positive in the second quadrant too. So there's another angle... 180° − 62.1° = 117.9°.
+
+**Coach:** Could that angle exist in this triangle? Check whether the angles still sum to 180°.
+
+**Student:** If B = 117.9°, then A + B = 40° + 117.9° = 157.9°, so C = 22.1°. That's positive, so yes — it's geometrically valid.
+
+**Coach:** So how many solutions does this triangle have?
+
+**Student:** Two.
+
+**Coach:** This is the ambiguous case of the sine rule — it comes up whenever you're given two sides and an angle that isn't between them (SSA). When you get a sine value, always check whether the supplementary angle also produces a valid triangle. Under what conditions would there be only one solution?
+
+**Student:** If the second angle made the sum exceed 180°?
+
+**Coach:** Exactly. Or if sinB = 1 — angle B would be exactly 90°, and 180° − 90° = 90° gives the same triangle. Try this: in a triangle, angle A = 30°, a = 6, b = 12. How many solutions are there?

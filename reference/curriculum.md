@@ -1,4 +1,4 @@
-# Australian Curriculum: Years 7–9 Mathematics
+# Australian Curriculum: Years 7–9 Mathematics (+ Year 10 Advanced)
 
 Source: Australian Curriculum, Assessment and Reporting Authority (ACARA), F-10 Mathematics
 
@@ -66,3 +66,27 @@ Source: Australian Curriculum, Assessment and Reporting Authority (ACARA), F-10 
 ### Statistics and Probability
 - **Probability:** conditional probability (informal); experimental vs theoretical probability; simulations
 - **Data:** comparing data sets using summary statistics; evaluating statistical claims; introduction to standard deviation (conceptual understanding)
+
+---
+
+## Year 10 (Advanced)
+
+These topics extend Year 9 and are typically encountered by high-achieving students working ahead or enrolled in an accelerated pathway. They form the bridge to senior secondary mathematics.
+
+### Number and Algebra
+- **Index laws:** review and extension; fractional indices (e.g. x^(1/2) = √x); negative indices; simplifying complex index expressions
+- **Quadratic equations:** solving by factorising; completing the square; the quadratic formula; determining the number of solutions using the discriminant (Δ = b² − 4ac)
+- **Functions and relations:** function notation f(x); domain and range; linear, quadratic, and exponential functions; transformations (vertical/horizontal shifts, reflections, dilations)
+- **Polynomials:** expanding and simplifying; dividing a polynomial by a linear factor; the remainder theorem; identifying roots
+- **Coordinate geometry:** distance formula; midpoint formula; gradient-intercept form; equation of a perpendicular bisector; point–line distance (conceptual)
+- **Logarithms (introduction):** logarithm as the inverse of exponentiation; log laws (product, quotient, power); solving simple log equations; log base 10 and natural log (conceptual)
+
+### Measurement and Geometry
+- **Surface area and volume:** spheres; cones; composite solids combining two or more shapes
+- **Trigonometry in non-right-angled triangles:** the sine rule (a/sinA = b/sinB); the cosine rule (c² = a² + b² − 2ab·cosC); area of a triangle using ½ab·sinC; choosing the right rule
+- **Circle geometry:** chord properties (perpendicular from centre bisects chord); tangent–radius relationship; angle in a semicircle; angles subtended by the same arc
+
+### Statistics and Probability
+- **Standard deviation:** formal calculation for small data sets; interpreting spread; comparing distributions using mean and standard deviation
+- **Bivariate data analysis:** Pearson correlation coefficient (r) — interpreting strength and direction; equation of the least-squares regression line; extrapolation vs interpolation risks
+- **Probability with set notation:** union (A ∪ B), intersection (A ∩ B), complement (A'); addition rule P(A ∪ B) = P(A) + P(B) − P(A ∩ B); conditional probability P(A|B) = P(A ∩ B)/P(B)

@@ -143,3 +143,81 @@ Each entry lists what a student must understand *before* the current concept wil
 - Mean, median, mode, and range (Year 7–8)
 - Reading and interpreting graphs (box plots, histograms, dot plots)
 - Basic understanding of spread and variability
+
+---
+
+## Year 10 Advanced
+
+### Quadratic Equations (all methods) — Year 10
+**Requires:**
+- Factorising quadratic trinomials (Year 9)
+- Expanding binomial products (Year 9)
+- Solving linear equations — understanding the goal is to isolate x
+- Confidence with square roots and surds (for the quadratic formula)
+
+### Completing the Square — Year 10
+**Requires:**
+- Expanding (x + a)² (perfect square trinomials — Year 9)
+- Factorising quadratic trinomials
+- Solving linear equations after rearranging
+
+### Functions and Function Notation — Year 10
+**Requires:**
+- Linear relationships and graphing (y = mx + c — Year 8)
+- Substitution into algebraic expressions
+- Understanding of domain (input values) at the concept level
+
+### Transformations of Functions — Year 10
+**Requires:**
+- Understanding functions and their graphs (linear, quadratic, exponential — Year 9)
+- Cartesian plane and coordinate plotting
+- Recognising the effect of a, h, k in y = a·f(x − h) + k requires algebraic fluency from Year 9
+
+### Index Laws (Fractional and Negative) — Year 10
+**Requires:**
+- Basic index laws: aᵐ × aⁿ = aᵐ⁺ⁿ, aᵐ ÷ aⁿ = aᵐ⁻ⁿ, (aᵐ)ⁿ = aᵐⁿ (Year 8–9)
+- Square and cube roots — conceptual and procedural understanding
+- Surds — simplifying (Year 9)
+
+### Logarithms — Year 10
+**Requires:**
+- Exponential functions and the idea that aˣ = y (Year 9)
+- Index laws, including fractional and negative indices
+- Solving equations by "undoing" operations — the inverse function concept
+
+### Coordinate Geometry (Distance, Midpoint, Perpendicular) — Year 10
+**Requires:**
+- Pythagoras' theorem — extended use on the Cartesian plane (Year 9)
+- Gradient and y = mx + c (Year 8)
+- Negative reciprocal gradients for perpendicular lines
+
+### Sine Rule and Cosine Rule — Year 10
+**Requires:**
+- Trigonometry in right-angled triangles — sin, cos, tan ratios (Year 9)
+- Rearranging formulas algebraically
+- Calculator use: sin⁻¹, cos⁻¹ for finding angles
+
+### Circle Geometry — Year 10
+**Requires:**
+- Properties of circles (radius, diameter, chord, tangent — introduced Year 7–8)
+- Pythagoras' theorem
+- Angle properties: angles in a triangle sum to 180°; vertically opposite, alternate angles
+
+### Standard Deviation (Formal) — Year 10
+**Requires:**
+- Mean (Year 7)
+- Understanding of deviation as distance from a centre value
+- Basic arithmetic with fractions and square roots
+
+### Bivariate Data and Regression — Year 10
+**Requires:**
+- Scatter plots and informal association (Year 8)
+- Linear equations — interpreting gradient and intercept in context (Year 8)
+- Understanding correlation does not imply causation
+
+### Conditional Probability and Set Notation — Year 10
+**Requires:**
+- Basic probability as a fraction (Year 7)
+- Two-step probability and tree diagrams (Year 8)
+- Informal conditional probability (Year 9)
+- Comfort with fractions and fraction operations
